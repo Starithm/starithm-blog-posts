@@ -1,5 +1,14 @@
 [
   {
+    "authors": "Starithm Team",
+    "category": "Platform",
+    "date": "2026-11-30",
+    "excerpt": "Starithm now has an MCP server at mcp.starithm.ai. Connect Claude or any MCP client, sign in with a free Starithm account, and your assistant can look up gamma-ray bursts, gravitational-wave, neutrino and X-ray events, read GCN Circulars and ATels, and pull extracted values, each one with the sentence it came from.",
+    "read_time": "4 min read",
+    "slug": "starithm-mcp-server",
+    "title": "Ask your AI assistant about any transient: the Starithm MCP server"
+  },
+  {
     "title": "How accurate is Starithm? Part 2: like-for-like checks against Greiner's table and GRBweb",
     "date": "2026-11-17",
     "category": "Platform",
