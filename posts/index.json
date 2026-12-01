@@ -1,5 +1,14 @@
 [
   {
+    "title": "Does your AI assistant need Starithm? Part 1: testing it against GCN's archive and web search",
+    "date": "2026-12-01",
+    "category": "Platform",
+    "excerpt": "AI assistants can read GCN Circulars themselves, so we tested whether Starithm's MCP server adds anything. On facts about one burst, it ties an assistant reading GCN's archive. On questions across bursts, after two fixes the test exposed, it found 64 of 64 catalogue-checked bursts in 1.9 minutes, against 36 of 64 from the Circulars alone and 63 of 64 in 9.4 minutes from web search.",
+    "slug": "does-your-ai-assistant-need-starithm-part-1",
+    "read_time": "6 min read",
+    "authors": "Starithm Team"
+  },
+  {
     "authors": "Starithm Team",
     "category": "Platform",
     "date": "2026-11-30",
