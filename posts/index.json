@@ -1,7 +1,7 @@
 [
   {
     "title": "Ask your AI assistant for a supernova's light curve",
-    "date": "2026-12-04",
+    "date": "2026-12-03",
     "category": "Platform",
     "excerpt": "Starithm now stores optical light curves for supernovae and other optical transients, from ATLAS forced photometry, ZTF, Rubin and TNS, and its MCP server hands the points to your AI assistant. We asked Claude and ChatGPT about SN 2026ahvu, a nearby Type Ia in NGC 1433. Both found the record and drew the curve, and Claude pointed out what our record was still missing, which we are now fixing.",
     "slug": "ask-your-assistant-for-a-light-curve",
