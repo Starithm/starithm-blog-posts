@@ -12,6 +12,33 @@
       <link>https://starithm.ai/blog</link>
     </image>
     <item>
+      <title><![CDATA[Ask your AI assistant for a supernova's light curve]]></title>
+      <link>https://starithm.ai/blog/posts/ask-your-assistant-for-a-light-curve</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/ask-your-assistant-for-a-light-curve</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Starithm now stores optical light curves for supernovae and other optical transients, from ATLAS forced photometry, ZTF, Rubin and TNS, and its MCP server hands the points to your AI assistant. We asked Claude and ChatGPT about SN 2026ahvu, a nearby Type Ia in NGC 1433. Both found the record and drew the curve, and Claude pointed out what our record was still missing, which we are now fixing.]]></description>
+      <category><![CDATA[Platform]]></category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Does your AI assistant need Starithm? Part 1: testing it against GCN's archive and web search]]></title>
+      <link>https://starithm.ai/blog/posts/does-your-ai-assistant-need-starithm-part-1</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/does-your-ai-assistant-need-starithm-part-1</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[AI assistants can read GCN Circulars themselves, so we tested whether Starithm's MCP server adds anything. On facts about one burst, it ties an assistant reading GCN's archive. On questions across bursts, after two fixes the test exposed, it found 64 of 64 catalogue-checked bursts in 1.9 minutes, against 36 of 64 from the Circulars alone and 63 of 64 in 9.4 minutes from web search.]]></description>
+      <category><![CDATA[Platform]]></category>
+      
+    </item>
+    <item>
+      <title><![CDATA[Ask your AI assistant about any transient: the Starithm MCP server]]></title>
+      <link>https://starithm.ai/blog/posts/starithm-mcp-server</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/starithm-mcp-server</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Starithm now has an MCP server at mcp.starithm.ai. Connect Claude or any MCP client, sign in with a free Starithm account, and your assistant can look up gamma-ray bursts, gravitational-wave, neutrino and X-ray events, read GCN Circulars and ATels, and pull extracted values, each one with the sentence it came from.]]></description>
+      <category><![CDATA[Platform]]></category>
+      
+    </item>
+    <item>
       <title><![CDATA[How accurate is Starithm? Part 2: like-for-like checks against Greiner's table and GRBweb]]></title>
       <link>https://starithm.ai/blog/posts/how-accurate-is-starithm-extraction-part-2</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/how-accurate-is-starithm-extraction-part-2</guid>
@@ -433,33 +460,6 @@
       <description><![CDATA[Magnetic reconnection—the sudden rearrangement of magnetic field lines that releases enormous energy—has long been suspected as the engine behind some...]]></description>
       <category><![CDATA[GRB]]></category>
       <source url="https://arxiv.org/abs/2606.13953v1">arXiv</source>
-    </item>
-    <item>
-      <title><![CDATA[Deep Search for Joint Sources of Gravitational Waves and High-Energy Neutrinos with IceCube During the Third Observing Run of LIGO and Virgo]]></title>
-      <link>https://starithm.ai/blog/posts/deep-search-for-joint-sources-of-gravitational-waves-and-hig-2601.07595</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/deep-search-for-joint-sources-of-gravitational-waves-and-hig-2601.07595</guid>
-      <pubDate>Tue, 16 Jun 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[The search for cosmic events that produce both gravitational waves and high-energy neutrinos represents one of the most ambitious goals in modern multi-messenger astronomy.]]></description>
-      <category><![CDATA[Gravitational Waves]]></category>
-      <source url="https://arxiv.org/abs/2601.07595v3">arXiv</source>
-    </item>
-    <item>
-      <title><![CDATA[EP-WXT trigger 01709258455 likely indicates a stellar flare from RX J0920.0+3052.]]></title>
-      <link>https://starithm.ai/blog/posts/event-01709258455</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/event-01709258455</guid>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[On the evening of February 17, 2026, the Einstein Probe's Wide-field X-ray Telescope detected a sudden burst of X-ray emission from a seemingly unremarkable patch of sky.]]></description>
-      <category><![CDATA[GRB]]></category>
-      
-    </item>
-    <item>
-      <title><![CDATA[Radio precursors of monster shocks: a mechanism for fast radio bursts from SGR 1935+2154]]></title>
-      <link>https://starithm.ai/blog/posts/radio-precursors-of-monster-shocks-a-mechanism-for-fast-radi-2606.10189</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/radio-precursors-of-monster-shocks-a-mechanism-for-fast-radi-2606.10189</guid>
-      <pubDate>Fri, 12 Jun 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[In December 2020, the magnetar SGR 1935+2154 produced a remarkable burst of radio emission—a fast radio burst (FRB) detected at gigahertz frequencies,...]]></description>
-      <category><![CDATA[Fast Radio Bursts]]></category>
-      <source url="https://arxiv.org/abs/2606.10189v1">arXiv</source>
     </item>
   </channel>
 </rss>

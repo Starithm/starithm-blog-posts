@@ -1,0 +1,35 @@
+name: Rebuild index and feed
+
+# Every post must be in posts/index.json (the blog lists from it) and feed.xml (RSS). The post
+# generators used to rebuild both; hand-written posts did not, and feed.xml went stale from
+# 17 Nov to 3 Dec 2026. This runs on any push that touches a post.
+on:
+  push:
+    branches: [main]
+    paths: ['posts/**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-index-feed
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: node .github/rebuild-index-feed.mjs
+      - name: Commit if changed
+        run: |
+          git add posts/index.json feed.xml
+          if git diff --cached --quiet; then echo "index.json and feed.xml already up to date"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: rebuild index.json and feed.xml"
+          git push
