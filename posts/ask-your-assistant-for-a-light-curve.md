@@ -10,7 +10,7 @@ authors: "Starithm Team"
 
 SN 2026ahvu is a Type Ia supernova in the barred spiral galaxy NGC 1433, at a redshift of just 0.0036. ATLAS discovered it on 2 November at magnitude 17.1. Three weeks later it peaked near magnitude 12.3, bright enough for a small telescope, and it is now fading.
 
-Until this week, Starithm knew its name and the one ATel about it, and nothing else. Now its record carries its position, discovery details and light curve, and any AI assistant connected to the [Starithm MCP server](/blog/starithm-mcp-server) can ask for the points with the new `get_light_curve` tool.
+Until this week, Starithm knew its name and the one ATel about it, and nothing else. Now its record carries its position, discovery details and light curve, and any AI assistant connected to the [Starithm MCP server](/blog/posts/starithm-mcp-server) can ask for the points with the new `get_light_curve` tool.
 
 ## A light curve in a terminal
 
@@ -61,7 +61,7 @@ This is the kind of reading we want: an assistant that looks at the data closely
 
 ## Try it
 
-Connect your assistant to `https://mcp.starithm.ai/mcp` ([setup](/blog/starithm-mcp-server)) and ask, for example:
+Connect your assistant to `https://mcp.starithm.ai/mcp` ([setup](/blog/posts/starithm-mcp-server)) and ask, for example:
 
 > Get the light curve of SN 2026ahvu from Starithm and tell me when it peaked in each band.
 
