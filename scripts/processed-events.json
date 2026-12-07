@@ -1,5 +1,11 @@
 {
   "events": {
+    "800190036": {
+      "slug": "event-800190036",
+      "noticeCount": 13,
+      "circularCount": 30,
+      "lastUpdated": "2026-12-07"
+    },
     "802827979": {
       "slug": "event-802827979",
       "noticeCount": 7,
@@ -44,9 +50,9 @@
     },
     "814930028": {
       "slug": "event-814930028",
-      "noticeCount": 11,
-      "circularCount": 36,
-      "lastUpdated": "2026-11-05"
+      "noticeCount": 15,
+      "circularCount": 37,
+      "lastUpdated": "2026-12-07"
     },
     "GBM_792220053": {
       "slug": "event-gbm-792220053",

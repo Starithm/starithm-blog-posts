@@ -1,5 +1,17 @@
 [
   {
+    "title": "Long GRB 260511B at z=2.007 with bright optical afterglow detected by SVOM and Fermi",
+    "date": "2026-12-07",
+    "category": "GRB",
+    "excerpt": "On 11 May 2026 at **11:00:31 UTC**, gamma-ray monitors on two spacecraft lit up within seconds of each other.",
+    "event_id": "800190036",
+    "significance": "High",
+    "notice_count": "13",
+    "circular_count": "30",
+    "read_time": "3 min read",
+    "slug": "event-800190036"
+  },
+  {
     "title": "Ask your AI assistant for a supernova's light curve",
     "date": "2026-12-03",
     "category": "Platform",
@@ -74,8 +86,8 @@
     "excerpt": "On the morning of October 29, 2026, the universe delivered a spectacular reminder of its violent extremes.",
     "event_id": "814930028",
     "significance": "High",
-    "notice_count": "11",
-    "circular_count": "36",
+    "notice_count": "15",
+    "circular_count": "37",
     "read_time": "3 min read",
     "slug": "event-814930028"
   },

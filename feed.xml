@@ -12,6 +12,15 @@
       <link>https://starithm.ai/blog</link>
     </image>
     <item>
+      <title><![CDATA[Long GRB 260511B at z=2.007 with bright optical afterglow detected by SVOM and Fermi]]></title>
+      <link>https://starithm.ai/blog/posts/event-800190036</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/event-800190036</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[On 11 May 2026 at **11:00:31 UTC**, gamma-ray monitors on two spacecraft lit up within seconds of each other.]]></description>
+      <category><![CDATA[GRB]]></category>
+      
+    </item>
+    <item>
       <title><![CDATA[Ask your AI assistant for a supernova's light curve]]></title>
       <link>https://starithm.ai/blog/posts/ask-your-assistant-for-a-light-curve</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/ask-your-assistant-for-a-light-curve</guid>
@@ -451,15 +460,6 @@
       <description><![CDATA[On March 14, 2026, at **10:25:14 UTC**, the Fermi Gamma-ray Burst Monitor (GBM) caught something remarkable: a gamma-ray burst (GRB) crossing the cosmos and arriving at Earth's doorstep.]]></description>
       <category><![CDATA[GRB]]></category>
       
-    </item>
-    <item>
-      <title><![CDATA[Twisted-pair unilateral reconnection: A unifying driver for magnetically powered astrophysical bursts]]></title>
-      <link>https://starithm.ai/blog/posts/twisted-pair-unilateral-reconnection-a-unifying-driver-for-m-2606.13953</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/twisted-pair-unilateral-reconnection-a-unifying-driver-for-m-2606.13953</guid>
-      <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Magnetic reconnection—the sudden rearrangement of magnetic field lines that releases enormous energy—has long been suspected as the engine behind some...]]></description>
-      <category><![CDATA[GRB]]></category>
-      <source url="https://arxiv.org/abs/2606.13953v1">arXiv</source>
     </item>
   </channel>
 </rss>
