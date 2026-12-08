@@ -12,6 +12,15 @@
       <link>https://starithm.ai/blog</link>
     </image>
     <item>
+      <title><![CDATA[QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data]]></title>
+      <link>https://starithm.ai/blog/posts/qcd-magnetars-as-the-engines-of-fast-radio-bursts-a-confront-2612.04749</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/qcd-magnetars-as-the-engines-of-fast-radio-bursts-a-confront-2612.04749</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Fast radio bursts (FRBs) remain one of radio astronomy's open puzzles, and the most prolific repeaters add three specific complications.]]></description>
+      <category><![CDATA[Fast Radio Bursts]]></category>
+      <source url="https://arxiv.org/abs/2612.04749v1">arXiv</source>
+    </item>
+    <item>
       <title><![CDATA[Long GRB 260511B at z=2.007 with bright optical afterglow detected by SVOM and Fermi]]></title>
       <link>https://starithm.ai/blog/posts/event-800190036</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/event-800190036</guid>
@@ -451,15 +460,6 @@
       <description><![CDATA[The rapid follow-up of transient astronomical events—from gravitational wave sources to exploding stars—has become central to modern astrophysics, yet a critical observational gap remains.]]></description>
       <category><![CDATA[Gravitational Waves]]></category>
       <source url="https://arxiv.org/abs/2606.17136v1">arXiv</source>
-    </item>
-    <item>
-      <title><![CDATA[GRB detected by Fermi GBM with moderate significance]]></title>
-      <link>https://starithm.ai/blog/posts/event-gbm-795176719</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/event-gbm-795176719</guid>
-      <pubDate>Thu, 18 Jun 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[On March 14, 2026, at **10:25:14 UTC**, the Fermi Gamma-ray Burst Monitor (GBM) caught something remarkable: a gamma-ray burst (GRB) crossing the cosmos and arriving at Earth's doorstep.]]></description>
-      <category><![CDATA[GRB]]></category>
-      
     </item>
   </channel>
 </rss>
