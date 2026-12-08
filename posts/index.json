@@ -1,5 +1,14 @@
 [
   {
+    "title": "Ask your AI assistant what ALeRCE saw at a position",
+    "date": "2026-12-08",
+    "category": "Platform",
+    "excerpt": "Starithm's MCP server now asks the ALeRCE broker for ZTF objects at any sky position and time, next to the gamma-ray, X-ray, neutrino and gravitational-wave events whose error regions cover that spot. Here is how to use it from Claude, ChatGPT or any MCP client, with GRB 261007A as the example.",
+    "slug": "alerce-through-starithm-mcp",
+    "read_time": "3 min read",
+    "authors": "Starithm Team"
+  },
+  {
     "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
     "date": "2026-12-08",
     "category": "Fast Radio Bursts",

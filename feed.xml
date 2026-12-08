@@ -12,6 +12,15 @@
       <link>https://starithm.ai/blog</link>
     </image>
     <item>
+      <title><![CDATA[Ask your AI assistant what ALeRCE saw at a position]]></title>
+      <link>https://starithm.ai/blog/posts/alerce-through-starithm-mcp</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/alerce-through-starithm-mcp</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Starithm's MCP server now asks the ALeRCE broker for ZTF objects at any sky position and time, next to the gamma-ray, X-ray, neutrino and gravitational-wave events whose error regions cover that spot. Here is how to use it from Claude, ChatGPT or any MCP client, with GRB 261007A as the example.]]></description>
+      <category><![CDATA[Platform]]></category>
+      
+    </item>
+    <item>
       <title><![CDATA[QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data]]></title>
       <link>https://starithm.ai/blog/posts/qcd-magnetars-as-the-engines-of-fast-radio-bursts-a-confront-2612.04749</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/qcd-magnetars-as-the-engines-of-fast-radio-bursts-a-confront-2612.04749</guid>
@@ -451,15 +460,6 @@
       <description><![CDATA[On February 25, 2026, at 03:33 UTC, the Einstein Probe's Wide-field X-ray Telescope (EP-WXT) detected a sudden surge of X-rays from a patch of sky in the constellation Leo.]]></description>
       <category><![CDATA[GRB]]></category>
       
-    </item>
-    <item>
-      <title><![CDATA[The Lazuli Space Observatory: Opportunities for time-domain and multi-messenger astronomy]]></title>
-      <link>https://starithm.ai/blog/posts/the-lazuli-space-observatory-opportunities-for-time-domain-a-2606.17136</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/the-lazuli-space-observatory-opportunities-for-time-domain-a-2606.17136</guid>
-      <pubDate>Sat, 20 Jun 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[The rapid follow-up of transient astronomical events—from gravitational wave sources to exploding stars—has become central to modern astrophysics, yet a critical observational gap remains.]]></description>
-      <category><![CDATA[Gravitational Waves]]></category>
-      <source url="https://arxiv.org/abs/2606.17136v1">arXiv</source>
     </item>
   </channel>
 </rss>
