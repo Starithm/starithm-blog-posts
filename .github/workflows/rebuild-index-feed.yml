@@ -21,15 +21,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - run: node .github/rebuild-index-feed.mjs
-      - name: Commit if changed
+      # Build from the latest main and retry if it moves underneath: two posts pushed seconds apart made the first
+      # run's push stale ("rejected, fetch first", 2026-12-10). Each attempt rebuilds from scratch, so nothing merges.
+      - name: Rebuild, commit if changed, push
         run: |
-          git add posts/index.json feed.xml
-          if git diff --cached --quiet; then echo "index.json and feed.xml already up to date"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: rebuild index.json and feed.xml"
-          git push
+          for attempt in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node .github/rebuild-index-feed.mjs
+            git add posts/index.json feed.xml
+            if git diff --cached --quiet; then echo "index.json and feed.xml already up to date"; exit 0; fi
+            git commit -q -m "chore: rebuild index.json and feed.xml"
+            if git push; then exit 0; fi
+            echo "main moved during the rebuild; retrying ($attempt)"; sleep 5
+          done
+          exit 1
