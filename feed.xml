@@ -12,6 +12,24 @@
       <link>https://starithm.ai/blog</link>
     </image>
     <item>
+      <title><![CDATA[Does your AI assistant need Starithm? Part 2: from Circulars to a paper figure, timed]]></title>
+      <link>https://starithm.ai/blog/posts/does-your-ai-assistant-need-starithm-part-2</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/does-your-ai-assistant-need-starithm-part-2</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[We gave three AI assistants the same request: turn GRB 261007A's GCN Circulars into an extinction-corrected afterglow fit and a paper figure. With Starithm's two MCP servers it took 5 minutes and $1.61. With web search and Python it took 22 minutes and could not quote its sources; with web search, curl and Python, 31 minutes and $2.46, and a figure better than ours.]]></description>
+      <category><![CDATA[Platform]]></category>
+      
+    </item>
+    <item>
+      <title><![CDATA[From GCN Circulars to a paper figure: GRB 261007A with two MCP servers]]></title>
+      <link>https://starithm.ai/blog/posts/grb-261007a-from-circulars-to-a-figure</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/grb-261007a-from-circulars-to-a-figure</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[One request to an AI assistant connected to Starithm's MCP server and the open-source Starithm Toolkit: get GRB 261007A's optical photometry from the Circulars, correct it for Galactic extinction, fit a physical afterglow model and make a figure. Five minutes later: a fit, a figure, every number cited, and a list of what the data can't constrain.]]></description>
+      <category><![CDATA[Platform]]></category>
+      
+    </item>
+    <item>
       <title><![CDATA[Ask your AI assistant what ALeRCE saw at a position]]></title>
       <link>https://starithm.ai/blog/posts/alerce-through-starithm-mcp</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/alerce-through-starithm-mcp</guid>
@@ -442,24 +460,6 @@
       <description><![CDATA[The detection of gravitational waves from merging neutron stars remains one of astronomy's most transformative achievements, yet searching for these s...]]></description>
       <category><![CDATA[Gravitational Waves]]></category>
       <source url="https://arxiv.org/abs/2607.01372v1">arXiv</source>
-    </item>
-    <item>
-      <title><![CDATA[Gamma-ray Bursts and Kilonovae from Gravitational Wave Events]]></title>
-      <link>https://starithm.ai/blog/posts/gamma-ray-bursts-and-kilonovae-from-gravitational-wave-event-2606.27037</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/gamma-ray-bursts-and-kilonovae-from-gravitational-wave-event-2606.27037</guid>
-      <pubDate>Thu, 02 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[The 2015 detection of gravitational waves from merging black holes marked a watershed moment in astronomy, but it was the 2017 observation of GW170817...]]></description>
-      <category><![CDATA[GRB]]></category>
-      <source url="https://arxiv.org/abs/2606.27037v1">arXiv</source>
-    </item>
-    <item>
-      <title><![CDATA[EP-WXT trigger 01709258631 identified as a likely stellar flare.]]></title>
-      <link>https://starithm.ai/blog/posts/event-01709258631</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/event-01709258631</guid>
-      <pubDate>Sat, 20 Jun 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[On February 25, 2026, at 03:33 UTC, the Einstein Probe's Wide-field X-ray Telescope (EP-WXT) detected a sudden surge of X-rays from a patch of sky in the constellation Leo.]]></description>
-      <category><![CDATA[GRB]]></category>
-      
     </item>
   </channel>
 </rss>

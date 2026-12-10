@@ -1,5 +1,23 @@
 [
   {
+    "title": "Does your AI assistant need Starithm? Part 2: from Circulars to a paper figure, timed",
+    "date": "2026-12-10",
+    "category": "Platform",
+    "excerpt": "We gave three AI assistants the same request: turn GRB 261007A's GCN Circulars into an extinction-corrected afterglow fit and a paper figure. With Starithm's two MCP servers it took 5 minutes and $1.61. With web search and Python it took 22 minutes and could not quote its sources; with web search, curl and Python, 31 minutes and $2.46, and a figure better than ours.",
+    "slug": "does-your-ai-assistant-need-starithm-part-2",
+    "read_time": "6 min read",
+    "authors": "Starithm Team"
+  },
+  {
+    "title": "From GCN Circulars to a paper figure: GRB 261007A with two MCP servers",
+    "date": "2026-12-10",
+    "category": "Platform",
+    "excerpt": "One request to an AI assistant connected to Starithm's MCP server and the open-source Starithm Toolkit: get GRB 261007A's optical photometry from the Circulars, correct it for Galactic extinction, fit a physical afterglow model and make a figure. Five minutes later: a fit, a figure, every number cited, and a list of what the data can't constrain.",
+    "slug": "grb-261007a-from-circulars-to-a-figure",
+    "read_time": "6 min read",
+    "authors": "Starithm Team"
+  },
+  {
     "title": "Ask your AI assistant what ALeRCE saw at a position",
     "date": "2026-12-08",
     "category": "Platform",
