@@ -12,6 +12,15 @@
       <link>https://starithm.ai/blog</link>
     </image>
     <item>
+      <title><![CDATA[Emulating Disk Ejecta from Black Hole - Neutron Star Mergers]]></title>
+      <link>https://starithm.ai/blog/posts/emulating-disk-ejecta-from-black-hole---neutron-star-mergers-2612.15674</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/emulating-disk-ejecta-from-black-hole---neutron-star-mergers-2612.15674</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[When a black hole tears apart a neutron star, the debris can settle into an accretion disk around the remnant black hole.]]></description>
+      <category><![CDATA[Gravitational Waves]]></category>
+      <source url="https://arxiv.org/abs/2612.15674v1">arXiv</source>
+    </item>
+    <item>
       <title><![CDATA[Does your AI assistant need Starithm? Part 2: from Circulars to a paper figure, timed]]></title>
       <link>https://starithm.ai/blog/posts/does-your-ai-assistant-need-starithm-part-2</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/does-your-ai-assistant-need-starithm-part-2</guid>
@@ -451,15 +460,6 @@
       <description><![CDATA[Neutron star mergers produce some of the universe's most extreme environments, forging the heaviest elements through rapid neutron capture and bathing the surrounding space in intense radiation.]]></description>
       <category><![CDATA[GRB]]></category>
       <source url="https://arxiv.org/abs/2607.00433v1">arXiv</source>
-    </item>
-    <item>
-      <title><![CDATA[AI-enabled gravitational-waves searches for binary neutron stars at optimal sensitivity]]></title>
-      <link>https://starithm.ai/blog/posts/ai-enabled-gravitational-waves-searches-for-binary-neutron-s-2607.01372</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/ai-enabled-gravitational-waves-searches-for-binary-neutron-s-2607.01372</guid>
-      <pubDate>Mon, 06 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[The detection of gravitational waves from merging neutron stars remains one of astronomy's most transformative achievements, yet searching for these s...]]></description>
-      <category><![CDATA[Gravitational Waves]]></category>
-      <source url="https://arxiv.org/abs/2607.01372v1">arXiv</source>
     </item>
   </channel>
 </rss>
