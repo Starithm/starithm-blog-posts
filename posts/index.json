@@ -11,6 +11,18 @@
     "slug": "emulating-disk-ejecta-from-black-hole---neutron-star-mergers-2612.15674"
   },
   {
+    "title": "GRB 261113A: bright long burst at z=3.58 with rapid optical decay and radio detection",
+    "date": "2026-12-16",
+    "category": "GRB",
+    "excerpt": "On 13 November 2026 at **14:30:59 UTC**, SVOM triggered on a burst that turned out to be one of the most thoroughly followed events of the season.",
+    "event_id": "sb26111302",
+    "significance": "High",
+    "notice_count": "5",
+    "circular_count": "33",
+    "read_time": "3 min read",
+    "slug": "event-sb26111302"
+  },
+  {
     "title": "Does your AI assistant need Starithm? Part 2: from Circulars to a paper figure, timed",
     "date": "2026-12-10",
     "category": "Platform",
@@ -1398,7 +1410,7 @@
     "event_id": "GBM_792220053",
     "significance": "High",
     "notice_count": "4",
-    "circular_count": "26",
+    "circular_count": "27",
     "read_time": "3 min read",
     "slug": "event-gbm-792220053"
   },

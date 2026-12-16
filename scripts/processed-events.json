@@ -57,8 +57,8 @@
     "GBM_792220053": {
       "slug": "event-gbm-792220053",
       "noticeCount": 4,
-      "circularCount": 26,
-      "lastUpdated": "2026-03-14"
+      "circularCount": 27,
+      "lastUpdated": "2026-12-16"
     },
     "GBM_794811435": {
       "slug": "event-gbm-794811435",
@@ -359,6 +359,12 @@
       "noticeCount": 3,
       "circularCount": 31,
       "lastUpdated": "2026-11-16"
+    },
+    "sb26111302": {
+      "slug": "event-sb26111302",
+      "noticeCount": 5,
+      "circularCount": 33,
+      "lastUpdated": "2026-12-16"
     }
   }
 }

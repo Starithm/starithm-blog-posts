@@ -21,6 +21,15 @@
       <source url="https://arxiv.org/abs/2612.15674v1">arXiv</source>
     </item>
     <item>
+      <title><![CDATA[GRB 261113A: bright long burst at z=3.58 with rapid optical decay and radio detection]]></title>
+      <link>https://starithm.ai/blog/posts/event-sb26111302</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/event-sb26111302</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[On 13 November 2026 at **14:30:59 UTC**, SVOM triggered on a burst that turned out to be one of the most thoroughly followed events of the season.]]></description>
+      <category><![CDATA[GRB]]></category>
+      
+    </item>
+    <item>
       <title><![CDATA[Does your AI assistant need Starithm? Part 2: from Circulars to a paper figure, timed]]></title>
       <link>https://starithm.ai/blog/posts/does-your-ai-assistant-need-starithm-part-2</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/does-your-ai-assistant-need-starithm-part-2</guid>
@@ -451,15 +460,6 @@
       <description><![CDATA[On the morning of July 4, 2026, the Fermi Gamma-ray Burst Monitor (GBM) detected a high-significance gamma-ray burst that set off alarms across the global transient astronomy network.]]></description>
       <category><![CDATA[GRB]]></category>
       
-    </item>
-    <item>
-      <title><![CDATA[Heavy element dust explains the late-time spectra of kilonovae]]></title>
-      <link>https://starithm.ai/blog/posts/heavy-element-dust-explains-the-late-time-spectra-of-kilonov-2607.00433</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/heavy-element-dust-explains-the-late-time-spectra-of-kilonov-2607.00433</guid>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Neutron star mergers produce some of the universe's most extreme environments, forging the heaviest elements through rapid neutron capture and bathing the surrounding space in intense radiation.]]></description>
-      <category><![CDATA[GRB]]></category>
-      <source url="https://arxiv.org/abs/2607.00433v1">arXiv</source>
     </item>
   </channel>
 </rss>
