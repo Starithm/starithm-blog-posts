@@ -12,6 +12,15 @@
       <link>https://starithm.ai/blog</link>
     </image>
     <item>
+      <title><![CDATA[Starithm alerts as notifications on your phone: setup for Android, iPhone and desktop]]></title>
+      <link>https://starithm.ai/blog/posts/alert-notifications-on-your-phone</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/alert-notifications-on-your-phone</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Starithm alerts can now arrive as notifications on your phone or computer, as well as by email. No app store, no extra account: turn them on from your alerts page. Here is how on Android, iPhone, iPad and desktop, and what to do if notifications are blocked.]]></description>
+      <category><![CDATA[Platform]]></category>
+      
+    </item>
+    <item>
       <title><![CDATA[Emulating Disk Ejecta from Black Hole - Neutron Star Mergers]]></title>
       <link>https://starithm.ai/blog/posts/emulating-disk-ejecta-from-black-hole---neutron-star-mergers-2612.15674</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/emulating-disk-ejecta-from-black-hole---neutron-star-mergers-2612.15674</guid>
@@ -451,15 +460,6 @@
       <description><![CDATA[As gravitational wave astronomy matures, the next frontier lies in catching the rare events where multiple cosmic messengers align—gravitational waves...]]></description>
       <category><![CDATA[GRB]]></category>
       <source url="https://arxiv.org/abs/2607.07120v1">arXiv</source>
-    </item>
-    <item>
-      <title><![CDATA[Fermi GBM detects a gamma-ray burst (GRB) with high significance]]></title>
-      <link>https://starithm.ai/blog/posts/event-804847014</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/event-804847014</guid>
-      <pubDate>Thu, 09 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[On the morning of July 4, 2026, the Fermi Gamma-ray Burst Monitor (GBM) detected a high-significance gamma-ray burst that set off alarms across the global transient astronomy network.]]></description>
-      <category><![CDATA[GRB]]></category>
-      
     </item>
   </channel>
 </rss>
