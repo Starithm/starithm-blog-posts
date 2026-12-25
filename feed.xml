@@ -12,6 +12,15 @@
       <link>https://starithm.ai/blog</link>
     </image>
     <item>
+      <title><![CDATA[When the circulars disagree: nine cases from reading the GCN record]]></title>
+      <link>https://starithm.ai/blog/posts/when-the-circulars-disagree</link>
+      <guid isPermaLink="true">https://starithm.ai/blog/posts/when-the-circulars-disagree</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Turning tens of thousands of GCN Circulars into one record per event is the same problem product catalogues and earthquake catalogues face: many reports, written differently, corrected over time. Nine real cases we found, what caused each one, what we changed, and what is still open.]]></description>
+      <category><![CDATA[Platform]]></category>
+      
+    </item>
+    <item>
       <title><![CDATA[Starithm alerts as notifications on your phone: setup for Android, iPhone and desktop]]></title>
       <link>https://starithm.ai/blog/posts/alert-notifications-on-your-phone</link>
       <guid isPermaLink="true">https://starithm.ai/blog/posts/alert-notifications-on-your-phone</guid>
@@ -451,15 +460,6 @@
       <description><![CDATA[On February 12, 2026, at **17:49 UTC**, the Fermi Gamma-ray Burst Monitor detected a powerful gamma-ray burst that would soon become a textbook example of multi-messenger astronomy in action.]]></description>
       <category><![CDATA[GRB]]></category>
       
-    </item>
-    <item>
-      <title><![CDATA[Prospect for Detection of Strongly Lensed Multi-messenger Signals of Binary Neutron Star Mergers]]></title>
-      <link>https://starithm.ai/blog/posts/prospect-for-detection-of-strongly-lensed-multi-messenger-si-2607.07120</link>
-      <guid isPermaLink="true">https://starithm.ai/blog/posts/prospect-for-detection-of-strongly-lensed-multi-messenger-si-2607.07120</guid>
-      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[As gravitational wave astronomy matures, the next frontier lies in catching the rare events where multiple cosmic messengers align—gravitational waves...]]></description>
-      <category><![CDATA[GRB]]></category>
-      <source url="https://arxiv.org/abs/2607.07120v1">arXiv</source>
     </item>
   </channel>
 </rss>
